@@ -1,0 +1,15 @@
+@mixin responsive-font($small, $large) {
+  font-size: $small;
+
+  @media (min-width: 768px) {
+    font-size: $large;
+  }
+}
+
+.title {
+  @include responsive-font(24px, 32px);
+}
+
+.subtitle {
+  @include responsive-font(18px, 24px);
+}
